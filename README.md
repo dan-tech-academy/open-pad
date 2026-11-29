@@ -6,12 +6,12 @@
 
 **Order tại bàn bằng mã QR cho quán ăn nhỏ. Mã nguồn mở, tự host, miễn phí.**
 
-[![CI](https://github.com/dantech0xff/open-pad/actions/workflows/ci.yml/badge.svg)](https://github.com/dantech0xff/open-pad/actions/workflows/ci.yml)
+[![CI](https://github.com/dan-tech-academy/open-pad/actions/workflows/ci.yml/badge.svg)](https://github.com/dan-tech-academy/open-pad/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-e8590c.svg)](LICENSE)
 ![100% web](https://img.shields.io/badge/n%E1%BB%81n%20t%E1%BA%A3ng-100%25%20web-e8590c)
 ![Cloudflare Workers](https://img.shields.io/badge/ch%E1%BA%A1y%20tr%C3%AAn-Cloudflare%20Workers-f38020)
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/dantech0xff/open-pad)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/dan-tech-academy/open-pad)
 
 </div>
 
@@ -93,7 +93,7 @@ Open Pad chạy trên [Cloudflare Workers](https://workers.cloudflare.com/). Gó
 Cần Node.js 22 trở lên.
 
 ```bash
-git clone https://github.com/dantech0xff/open-pad.git
+git clone https://github.com/dan-tech-academy/open-pad.git
 cd open-pad
 npm install
 npx wrangler login
