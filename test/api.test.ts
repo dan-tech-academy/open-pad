@@ -117,8 +117,10 @@ describe('khách order tại bàn', () => {
   })
 
   it('đổi giá hoặc xóa món không làm đổi order đã gửi', async () => {
-    await admin(`/admin/items/${pho}`, 'PUT', { categoryId: catId, name: 'Phở bò đặc biệt', price: 70000 })
-    await admin(`/admin/items/${tra}`, 'DELETE')
+    expect((await admin(`/admin/items/${pho}`, 'PUT', { categoryId: catId, name: 'Phở bò đặc biệt', price: 70000 })).status).toBe(200)
+    expect((await admin(`/admin/items/${tra}`, 'DELETE')).status).toBe(200)
+    const menu = (await guest(`/public/menu?t=${token}`)).json
+    expect(menu.items.map((i: Json) => [i.name, i.price])).toEqual([['Phở bò đặc biệt', 70000]])
     const mine = (await guest(`/public/orders?t=${token}`)).json
     expect(mine.total).toBe(125000)
     expect(mine.orders[0].items[0]).toEqual({ name: 'Phở bò', price: 55000, qty: 2 })
