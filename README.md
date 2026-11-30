@@ -130,6 +130,7 @@ Sau đó:
 ```bash
 npm install
 npm run dev        # http://localhost:5173, dùng D1 giả lập cục bộ
+npm test           # test API, chạy trong runtime Workers với D1 cục bộ
 npm run build      # kiểm tra kiểu và build
 npm run cf-typegen # sinh lại kiểu sau khi sửa wrangler.jsonc
 ```
@@ -162,8 +163,8 @@ worker/   API Hono chạy trên Cloudflare Workers
 
 - Cần internet. Mất mạng thì không order được.
 - Không chống spam order ngoài việc đổi mã QR của bàn.
-- Chưa có bộ test tự động. Luồng chính đã được kiểm tra thủ công trên trình duyệt thật với bản build production.
-- Nút Deploy to Cloudflare chưa được thử trên tài khoản Cloudflare thật.
+- Test tự động (`npm test`) phủ API: thiết lập, đăng nhập, order, phục vụ, quản lý. Giao diện chưa có test tự động, mới được kiểm tra bằng tay trên trình duyệt thật.
+- `npm run deploy` đã chạy được trên Cloudflare thật (Worker và D1 tự tạo). Riêng nút Deploy to Cloudflare thì chưa được thử.
 - Giao diện chỉ có tiếng Việt.
 
 ## Giấy phép
