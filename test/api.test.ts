@@ -15,6 +15,8 @@ function client() {
       {
         method,
         headers: {
+          // Browsers send Origin on every write; same-origin writes must be accepted.
+          ...(method !== 'GET' ? { Origin: ORIGIN } : {}),
           ...(cookie ? { Cookie: cookie } : {}),
           ...(body !== undefined && !isBytes ? { 'Content-Type': 'application/json' } : {}),
           ...headers,
